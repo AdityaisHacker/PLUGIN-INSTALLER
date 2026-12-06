@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Delete a conversation permanently from the Session sidebar menu. Removes the stored log, its projection cache, and Workspace accounting, after an explicit confirmation. DeepSeek Harness ships archive only, so this adds the deletion the product omits.",
+    "detail": "docs/DETAIL.md"
+  }
+}
